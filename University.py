@@ -13,3 +13,5 @@ if mark1 >= 35 and mark2 >= 35 and mark3 >= 35 and mark4 >= 35 and mark5 >= 35:
     print("Total Marks:", total)
     print("Average Marks:", average)
     print("Result: Pass")
+    Attendence=int(input("Enter Student Attendence"))
+    
